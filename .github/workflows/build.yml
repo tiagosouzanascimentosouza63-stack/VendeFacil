@@ -26,7 +26,7 @@ jobs:
 
       - name: Extrair projeto
         run: |
-          unzip VendeFacil-Android-Projeto.zip -d projeto
+          unzip VendeFacil-Android-Projeto-2.zip -d projeto
 
       - name: Compilar APK
         run: |
